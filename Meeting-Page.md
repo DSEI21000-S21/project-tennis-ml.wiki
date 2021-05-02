@@ -3,7 +3,7 @@ Wednesday, April 28, 2021
 Van and I met to discuss how we are going to tackle to project and leverage the GitHub workflow outlined by the professor.
 
 These were the action items: 
-* Maintain Wiki
+* Maintain Wiki (Vano)
 * Look at the new dataset and see what insights we can gain from it
 * Review the research paper for insights
 * We decided not to use the branches that we created earlier
