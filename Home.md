@@ -10,3 +10,14 @@ objectively, so as to improve the accuracy of the prediction. We then used them 
 outcome of the 2015 US OPEN tennis matches (63 men and 31 women’s games) before they took place. The
 tennis match prediction in sports literature thus far reported an accuracy rate of 70%.The accuracy of our
 proposed model which combines data and judgment reaches 85.1%
+
+Forecasts have been divided into two
+
+types: predicting the champion team in a com-
+petition or a season, and predicting the winner
+
+of an individual game. So far, however, tennis
+has not received the attention it deserves that
+scholars have paid to football, basketball, and
+
+soccer.
